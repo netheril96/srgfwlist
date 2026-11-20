@@ -2277,6 +2277,7 @@
 ||ifan.cz.cc
 ||mike.cz.cc
 ||nic.cz.cc
+||duck.ai
 ||dh.net
 ||divdyn.com
 ||data18.com
@@ -2626,6 +2627,7 @@
 ||fw.cm
 ||fxcm-chinese.com
 ||f95zone.to
+||gamma.app
 ||c.go-mpulse.net
 ||getmonero.org
 ||gate.com
@@ -2648,7 +2650,6 @@
 ||gabocorp.com
 ||gagaoolala.com
 ||galenwu.com
-||game735.com
 ||wiki.gamerp.jp
 ||gamer.com.tw
 ||gamez.com.tw
@@ -3844,6 +3845,7 @@
 ||rxhj.net
 ||raphael.app
 ||rule34.us
+||soulogic.com
 ||supjav.com
 ||api.shuaiapi.com
 ||sb.sb
