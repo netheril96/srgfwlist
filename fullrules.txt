@@ -2037,6 +2037,9 @@
 ||bvpn.com
 ||bwh1.net
 ||bypasscensorship.org
+||cnyes.com
+||cmoney.tw
+||cmmedia.com.tw
 ||console.typesafe.ai
 ||cangku.moe
 ||chineseposters.net
@@ -2397,6 +2400,7 @@
 ||dwnews.net
 ||dynawebinc.com
 ||dysfz.cc
+||e-info.org.tw
 ||movie.eroterest.net
 ||edigest.hk
 ||app.element.io
@@ -2627,6 +2631,7 @@
 ||fw.cm
 ||fxcm-chinese.com
 ||f95zone.to
+||greenbean.media
 ||gamma.app
 ||c.go-mpulse.net
 ||getmonero.org
@@ -2759,6 +2764,9 @@
 ||gumroad.com
 ||gunsamerica.com
 ||gvlib.com
+||hkfeature.com
+||hkcourtnews.com
+||hkcitycreation.com
 ||hentaiclub.net
 ||hanimeone.me
 ||hanime1.com
@@ -3110,6 +3118,8 @@
 ||kxsw.life
 ||kzaobao.com
 ||kzeng.info
+||limedia.tw
+||lifesitenews.com
 ||linux.sb
 ||level-plus.net
 ||libgen.is
@@ -3198,6 +3208,9 @@
 ||lzjscript.com
 ||lzmtnews.org
 ||leonardo.ai
+||my-formosa.com.tw
+||moneynet.com.tw
+||master-insight.com
 ||minkch.com
 ||matichon.co.th
 ||moeli-desu.com
@@ -3368,6 +3381,7 @@
 ||myparagliding.com
 ||mypopescu.com
 ||myspacecdn.com
+||nextapple.com
 ||njavtv.com
 ||njav.tv
 ||njav.com
@@ -3548,6 +3562,8 @@
 ||www.oxid.it
 ||ow.ly
 ||ozvoice.org
+||pulsehknews.com
+||passiontimes.hk
 ||po-kaki-to.com
 ||perma.cc
 ||penguin.com.au
@@ -3845,6 +3861,8 @@
 ||rxhj.net
 ||raphael.app
 ||rule34.us
+||singpao.com.hk
+||shanghainationalparty.com
 ||soulogic.com
 ||supjav.com
 ||api.shuaiapi.com
@@ -4080,6 +4098,12 @@
 ||sylfoundation.org
 ||syncback.com
 ||sotwe.com
+||thewitnesshk.com
+||thestar.com
+||thestandard.com.hk
+||theonlinecitizen.com
+||thecollectivehk.com
+||taiwantoday.tw
 ||torrentleech.org
 ||taiav.com
 ||tryai.dev
@@ -4520,6 +4544,7 @@
 ||vrchat.com
 ||vrporn.com
 ||vtunnel.com
+||womany.net
 ||wallhaven.cc
 ||wtfpass.com
 ||write.as
@@ -4688,6 +4713,7 @@
 ||xxx.xxx
 ||xxxx.com.au
 ||xxxymovies.com
+||mc.yandex.ru
 ||youversionapi.com
 ||yfsp.tv
 ||youmind.com
