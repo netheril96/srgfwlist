@@ -1709,6 +1709,7 @@
 ||9bis.com
 ||9bis.net
 ||9news.com.au
+||aicu.cc
 ||livingatlas.arcgis.com
 ||basemaps.arcgis.com
 ||experience.arcgis.com
@@ -2281,6 +2282,7 @@
 ||ifan.cz.cc
 ||mike.cz.cc
 ||nic.cz.cc
+||danmakus.com
 ||duck.ai
 ||dh.net
 ||divdyn.com
@@ -3862,6 +3864,7 @@
 ||rxhj.net
 ||raphael.app
 ||rule34.us
+||spacedesk.net
 ||singpao.com.hk
 ||shanghainationalparty.com
 ||soulogic.com
