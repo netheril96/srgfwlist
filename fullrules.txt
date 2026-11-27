@@ -171,6 +171,7 @@
 ||googlesyndication.com
 ||googletagmanager.com
 ||googletagservices.com
+||greencloudvps.com
 ||gresearch.com
 ||gstatic.com
 ||guruin.com

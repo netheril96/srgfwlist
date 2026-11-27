@@ -1,4 +1,3 @@
-*.greencloudvps.com
 *.0123456789nonexistent.com
 *.0d.kebhana.mx
 *.1337.abcvg.info
@@ -174,6 +173,7 @@
 *.googlesyndication.com +proxy
 *.googletagmanager.com +proxy
 *.googletagservices.com +proxy
+*.greencloudvps.com
 *.gresearch.com +proxy
 *.gstatic.com +proxy
 *.guruin.com +proxy
