@@ -1,4 +1,3 @@
-*.xpra.org
 *.0123456789nonexistent.com
 *.0d.kebhana.mx
 *.1337.abcvg.info
@@ -488,6 +487,7 @@
 *.xiaoxintv.net +proxy
 *.xlmp4.com +proxy
 *.xposed.info +proxy
+*.xpra.org
 *.youku-tv.blogspot.com +proxy
 *.youtube.com +proxy
 *.yts.mx +proxy

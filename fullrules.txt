@@ -477,6 +477,7 @@
 ||xiaoxintv.net
 ||xlmp4.com
 ||xposed.info
+||xpra.org
 ||youtube.com
 ||yts.mx
 ||za.group
