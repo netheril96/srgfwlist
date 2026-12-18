@@ -1,4 +1,3 @@
-*.newreleases.io
 *.0123456789nonexistent.com
 *.0d.kebhana.mx
 *.1337.abcvg.info
@@ -267,6 +266,7 @@
 *.naehrdine.blogspot.com +proxy
 *.ndmctsgh.edu.tw +proxy
 *.neoseeker.com +proxy
+*.newreleases.io
 *.newrepublic.com +proxy
 *.nextcloud.com
 *.nexus-cdn.com +proxy

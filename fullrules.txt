@@ -261,6 +261,7 @@
 ||nabble.com
 ||ndmctsgh.edu.tw
 ||neoseeker.com
+||newreleases.io
 ||newrepublic.com
 ||nextcloud.com
 ||nexus-cdn.com
@@ -2407,6 +2408,7 @@
 ||dwnews.net
 ||dynawebinc.com
 ||dysfz.cc
+||ehgt.org
 ||e-info.org.tw
 ||movie.eroterest.net
 ||edigest.hk
@@ -2905,6 +2907,7 @@
 ||hyperrate.com
 ||hypothes.is
 ||ebook.hyread.com.tw
+||itsacg.com
 ||ipac.global
 ||infosec.exchange
 ||idcflare.com
@@ -3389,6 +3392,7 @@
 ||myparagliding.com
 ||mypopescu.com
 ||myspacecdn.com
+||nhentai.com
 ||nextapple.com
 ||njavtv.com
 ||njav.tv
