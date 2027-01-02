@@ -1636,6 +1636,7 @@
 ||yahoo.com.tw
 ||yahoo.com.hk
 ||yahoo.com
+||8world.com
 ||51papaya.com
 ||123av.org
 ||7x24hrs.com
@@ -1712,6 +1713,8 @@
 ||9bis.com
 ||9bis.net
 ||9news.com.au
+||airforce.com
+||androidpolice.com
 ||anntw.com
 ||asiatimes.com
 ||aicu.cc
@@ -2047,6 +2050,7 @@
 ||bvpn.com
 ||bwh1.net
 ||bypasscensorship.org
+||chinalawtranslate.com
 ||chugoku-np.co.jp
 ||chibanippo.co.jp
 ||chiangraitimes.com
@@ -2296,6 +2300,8 @@
 ||ifan.cz.cc
 ||mike.cz.cc
 ||nic.cz.cc
+||defense.gov
+||dogpile.com
 ||diamond.jp
 ||danmakus.com
 ||duck.ai
@@ -2418,6 +2424,7 @@
 ||dwnews.net
 ||dynawebinc.com
 ||dysfz.cc
+||ezsub.com
 ||ehgt.org
 ||e-info.org.tw
 ||movie.eroterest.net
@@ -2650,6 +2657,7 @@
 ||fw.cm
 ||fxcm-chinese.com
 ||f95zone.to
+||gettyimages.co.uk
 ||gunosy.com
 ||globalnewstv.com.tw
 ||greenbean.media
@@ -2785,6 +2793,8 @@
 ||gumroad.com
 ||gunsamerica.com
 ||gvlib.com
+||hack.chat
+||heise.de
 ||hokkaido-np.co.jp
 ||hkfeature.com
 ||hkcourtnews.com
@@ -2920,6 +2930,7 @@
 ||hyperrate.com
 ||hypothes.is
 ||ebook.hyread.com.tw
+||informat.ro
 ||jbpress.ismedia.jp
 ||i-meihua.com
 ||itsacg.com
@@ -3040,6 +3051,7 @@
 ||ixquick.com
 ||iyouport.com
 ||iyouport.org
+||justice.gov
 ||j-cast.com
 ||ga.jspm.io
 ||javchu.com
@@ -3091,6 +3103,7 @@
 ||justhost.ru
 ||justmysocks1.net
 ||juziyue.com
+||kardz.com
 ||kyoto-np.co.jp
 ||kobe-np.co.jp
 ||kanaloco.jp
@@ -3238,6 +3251,8 @@
 ||lzjscript.com
 ||lzmtnews.org
 ||leonardo.ai
+||myvideo.net.tw
+||mapcarta.com
 ||mainichi.jp
 ||mobilism.org
 ||my-formosa.com.tw
@@ -3413,6 +3428,8 @@
 ||myparagliding.com
 ||mypopescu.com
 ||myspacecdn.com
+||nexitallysafe.com
+||nostr.com
 ||newsdig.tbs.co.jp
 ||news.ntv.co.jp
 ||nishinippon.co.jp
@@ -3532,6 +3549,7 @@
 ||nvtongzhisheng.org
 ||nyaa.eu
 ||nybooks.com
+||odysseia.site
 ||okinawatimes.co.jp
 ||oldmapsonline.org
 ||umap.openstreetmap.fr
@@ -3602,6 +3620,8 @@
 ||www.oxid.it
 ||ow.ly
 ||ozvoice.org
+||pcmarket.com.hk
+||pari.cafe
 ||president.jp
 ||pinview.com.tw
 ||pulsehknews.com
@@ -3904,6 +3924,10 @@
 ||rxhj.net
 ||raphael.app
 ||rule34.us
+||synthid.com
+||ssrn.com
+||semafor.com
+||searx.space
 ||smartnews.com
 ||slownews.com
 ||spacedesk.net
@@ -4597,6 +4621,7 @@
 ||vrchat.com
 ||vrporn.com
 ||vtunnel.com
+||war.gov
 ||welib.gl
 ||waifulabs.com
 ||womany.net
@@ -4768,6 +4793,7 @@
 ||xxx.xxx
 ||xxxx.com.au
 ||xxxymovies.com
+||yorkbbs.ca
 ||yomiuri.co.jp
 ||mc.yandex.ru
 ||youversionapi.com
